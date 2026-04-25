@@ -1,0 +1,24 @@
+# Design Principles for this Project
+- **Visual Style**: High-end SaaS. Use plenty of whitespace (padding/margin).
+- **Colors**: Use a "Slate" or "Zinc" 950 background for Dark Mode. Use a primary accent color like "Indigo-600".
+- **Typography**: Use 'Geist Sans' or 'Inter' for body, and a bold Serif or tight Sans-serif for headings.
+- **Components**: Use Radix UI / Shadcn primitives.
+- **Modern Polish**: Use subtle gradients (from-transparent to-white/10), glassmorphism (backdrop-blur), and soft borders (border-white/5).
+- **No-Boring-Divs**: Never use a plain <div> for a section. Always include `py-20` (vertical padding) and a `max-w-7xl` container.
+
+Install the "Modern DNA" (Shadcn UI)
+Add the "Beast" components (The ones that make a site look expensive):
+
+```bash
+npx shadcn-ui@latest add button card badge dialog navigation-menu
+```
+
+Try to use this type of blocks to make our landing page look beautiful: "Bento Grid": For features (looks organized and modern).
+
+"Glassmorphism": For headers (backdrop-blur-md).
+
+"Subtle Mesh Gradient": For the background (prevents the "flat" look).
+
+"Micro-interactions": Ask for framer-motion hovers (e.g., "Make these cards slightly lift and glow on hover").
+Use Unsplash source URLs for placeholder images.
+Use Lucide-React icons for everything. Set the stroke width to 1.5 for a premium feel.
